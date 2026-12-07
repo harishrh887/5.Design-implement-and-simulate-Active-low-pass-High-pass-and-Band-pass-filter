@@ -122,15 +122,15 @@ Let Ri = Rf = 10 KΩ
 •	Save the file by giving file name.
 •	Click on the run option ->click advanced open ->select Ac analysis->enter the amplitude time delay stop time value.
 •	Click on the run option ->simulation window opens->place the probe ->output graph is obtained.
- 
   **LT SPICE**
   **CIRCUIT and Waveform**
-<img width="716" height="1100" alt="image" src="https://github.com/user-attachments/assets/6ac56ef5-130b-4ff6-afeb-1400bd55c5cc" />
+  
+ <img width="716" height="1100" alt="image" src="https://github.com/user-attachments/assets/6ac56ef5-130b-4ff6-afeb-1400bd55c5cc" />
  <img width="716" height="1020" alt="image" src="https://github.com/user-attachments/assets/96da89a6-6046-4203-8616-36193323aed5" />
  <img width="720" height="972" alt="WhatsApp Image 2026-12-07 at 4 06 19 PM" src="https://github.com/user-attachments/assets/8afe87b0-96f6-4f1a-be51-7e5cd70fa63c"/>
  <img width="465" height="627" alt="image" src="https://github.com/user-attachments/assets/1470f1a5-904e-4e4e-ab97-7548069bed30" />
-<img width="716" height="936" alt="image" src="https://github.com/user-attachments/assets/17f2f68a-1e15-4779-9e35-d218c0ae2771" />
-<img width="716" height="1132" alt="image" src="https://github.com/user-attachments/assets/69212e87-52c4-497c-b5c1-71d3dc6e1d51" />
+ <img width="716" height="936" alt="image" src="https://github.com/user-attachments/assets/17f2f68a-1e15-4779-9e35-d218c0ae2771" />
+ <img width="716" height="1132" alt="image" src="https://github.com/user-attachments/assets/69212e87-52c4-497c-b5c1-71d3dc6e1d51" />
 
 
 
